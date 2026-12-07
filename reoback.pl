@@ -9,11 +9,13 @@
 #
 # Copyright (c) 2001, 2002 Randy Oyarzabal (techno91<at>users.sourceforge.net)
 #
-# Other developers and contributors:
-#    Andy Swanner      (andys6276<at>users.sourceforge.net)
-#    Richard Griswold  (griswold<at>users.sourceforge.net)
+# Other developers and contributors (see docs/CREDITS.md):
 #    Nate Steffenhagen (frankspikoli<at>users.sourceforge.net)
-#    Anthony L. Awtrey, SCP Patch
+#    Richard Griswold  (griswold<at>users.sourceforge.net)
+#    Andy Swanner      (andys6276<at>users.sourceforge.net)
+#    Anthony L. Awtrey, SCP patch
+#    Christian Schiffler (c.schiffler<at>cyberspectrum.de), 2020 hotfixes
+#    Marc Reimann (MacKP, reimann<at>mediendepot-ruhr.de), 2020 hotfix
 #
 # This program is free software; you can redistribute it and/or modify
 # it under the terms of the GNU General Public License as published by

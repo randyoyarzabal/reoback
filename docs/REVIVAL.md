@@ -9,10 +9,10 @@ GitHub (<https://github.com/randyoyarzabal/reoback>) is where REOBack is maintai
 `dev` is the development line after that release:
 
 - SourceForge CVS through the unreleased Pre 1.1 tip (22 November 2007). The program version string is still `Pre 1.1`.
-- The three 2020 hotfixes from https://github.com/MacKP/reoback branch `hotfixes`, tip `4b2734e`:
-  - `7400d86` loads `IO::Socket::SSL` before `Net::FTP`.
-  - `04d8742` passes tar `-X` before `-T`, so `--exclude-from` takes effect.
-  - `4b2734e` makes `logDie` and `logWarn` call `die` and `warn` when Log::Log4perl is off.
+- The three 2020 hotfixes from https://github.com/MacKP/reoback branch `hotfixes`, tip `4b2734e`. Names and the older contributors are in `docs/CREDITS.md`.
+  - `7400d86`, Christian Schiffler, loads `IO::Socket::SSL` before `Net::FTP`.
+  - `04d8742`, Christian Schiffler, passes tar `-X` before `-T`, so `--exclude-from` takes effect.
+  - `4b2734e`, Marc Reimann (GitHub MacKP), makes `logDie` and `logWarn` call `die` and `warn` when Log::Log4perl is off.
 - Fixes added on this branch after that tip:
   - SMB mounts read `remotepasswd` and `remotepath` from `settings.conf`. The command had been using `remotepassword` and `remothpath`.
   - `resetBackups` unlinks `status.dat` and `archives.dat` only when that file exists.

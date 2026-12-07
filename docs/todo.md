@@ -13,7 +13,7 @@ SourceForge is abandoned. REOBack is maintained at <https://github.com/randyoyar
 
 The 2017 placeholder branch `master` was deleted on December 6, 2026. It is not part of the CVS history.
 
-`README.md`, `LICENSE`, and this note were copied onto `main` before the review. GitHub reports the license as GPL-2.0. The project header that used to sit above the GPL text remains in `docs/LICENSE`. Further edits stay on `dev` until that review. The man page is `docs/man/reoback.1` (the `.gz` files are the same page). On `dev`, the man page and `reoback.pl --help` name GitHub as the project home and include `--full` and `--reset`.
+`README.md`, `LICENSE`, and this note were copied onto `main` before the review. GitHub reports the license as GPL-2.0. The project header that used to sit above the GPL text remains in `docs/LICENSE`. Further edits stay on `dev` until that review. Contributor names, including the 2020 hotfixes, are in `docs/CREDITS.md` on `dev`. The man page is `docs/man/reoback.1` (the `.gz` files are the same page). On `dev`, the man page and `reoback.pl --help` name GitHub as the project home and include `--full` and `--reset`.
 
 ## Tracker
 
