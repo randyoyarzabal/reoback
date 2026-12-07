@@ -214,25 +214,30 @@ backups as NFS mount-points are simply represented as a local directory.
 9. How do I report bugs?
 ----------------------------------------------------------------------
 
-Please use the bug tracking feature at sourceforge to report any 
-bugs.  The URL is:
+Please report bugs and requests on GitHub:
+     https://github.com/randyoyarzabal/reoback/issues
+
+The SourceForge project is abandoned:
      http://sourceforge.net/projects/reoback/
 
 ----------------------------------------------------------------------
 10. I have a great idea for REOBack, do you care?
 ----------------------------------------------------------------------
 
-Of course we do!  Please send all ideas, suggestions, or comments to:
-     techno91@users.sourceforge.net
+Open a GitHub issue:
+     https://github.com/randyoyarzabal/reoback/issues
+
+The address used while the project was on SourceForge was
+techno91@users.sourceforge.net.
 
 
 ----------------------------------------------------------------------
 11. Does REOBack have a mailing list?
 ----------------------------------------------------------------------
 
-Yes. The address is: reoback-discussion@lists.sourceforge.net
-To subscribe/unsubscribe to list, visit our project page at 
-http://sourceforge.net/projects/reoback/
+It did. The address was reoback-discussion@lists.sourceforge.net.
+That list is not maintained. The project is on GitHub:
+https://github.com/randyoyarzabal/reoback
 
 ----------------------------------------------------------------------
 12. Possible future enhancements.
@@ -241,5 +246,5 @@ http://sourceforge.net/projects/reoback/
    - Web configuration interface
    - Mail notifications
    
-   If you have a feature request, make sure to add them to our source 
-   forge project page at: http://sourceforge.net/projects/reoback/
+   Open a feature request at:
+   https://github.com/randyoyarzabal/reoback/issues

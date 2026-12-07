@@ -111,7 +111,11 @@ a man page is included and can be access by either:
 
    man reoback or man reoback.pl
 
-Please report any comments, questions or bugs at the project website at: 
+Please report comments, questions, or bugs on GitHub:
+
+https://github.com/randyoyarzabal/reoback/issues
+
+The SourceForge project is abandoned:
 
 http://sourceforge.net/projects/reoback/
 
