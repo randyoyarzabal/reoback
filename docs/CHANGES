@@ -15,8 +15,43 @@
 #	 Anthony L. Awtrey, SCP Patch
 ############################################################################
 
+
+December 7, 2026: dev line (not a release)
+==========================================
+
+The last published release is still 1.0 Release 3 (23 March 2002), on
+branch main. Version 1.1 was never published. The notes in this section
+belong to branch dev only.
+
+- SMB mounts read remotepasswd and remotepath from settings.conf. The
+  mount command had been looking up remotepassword and remothpath, so
+  the password and remote path in the config file were ignored.
+
+- resetBackups deletes status.dat and archives.dat only when that file
+  exists. A missing file no longer aborts the reset of the other one.
+
+- run_reoback.sh finds reoback.pl and conf/settings.conf next to the
+  script, so ./run_reoback.sh works from a checkout. The settings file
+  still ships with absolute paths that must be edited before a backup.
+
+Hotfixes already on this line, from the MacKP/reoback hotfixes branch
+in 2020:
+
+- IO::Socket::SSL is loaded before Net::FTP, which avoids
+  "Too late to run INIT block" inside IO::Socket::SSL.
+
+- The tar exclude file (-X) is passed before the include file (-T).
+  GNU tar ignores --exclude-from when it comes after --files-from.
+
+- logDie and logWarn call die and warn when Log::Log4perl is off.
+  They had been calling themselves.
+
+
 November 23, 2007: Version 1.1 Release 1
 =================================
+
+Unreleased. This is the Pre 1.1 work from November 2007. It was never
+published. The last published release is 1.0 Release 3.
 
 - System commands such as mount and tar are now in the configuration file.
 
