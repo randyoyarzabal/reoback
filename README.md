@@ -4,7 +4,7 @@ REOBack (pronounced "ray-o-back") is a backup program for Unix-like systems. It 
 
 ## Branches
 
-`main` is REOBack 1.0 Release 3 (23 March 2002), the last published release, and it is the default branch.
+`main` is REOBack 1.0 Release 3 (23 March 2002), the last published release. Clone that branch for the release.
 
 `dev` is this branch: development after that release. It is the SourceForge CVS history through the unreleased Pre 1.1 tip (22 November 2007), three hotfixes from 2020, and the small fixes described in [docs/REVIVAL.md](docs/REVIVAL.md). The program still reports its version as Pre 1.1. Version 1.1 was never published.
 
