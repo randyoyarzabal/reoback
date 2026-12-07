@@ -37,6 +37,12 @@ These reports are already addressed on `dev`, and the issues are still open:
 - #8, withdrawn by the reporter on SourceForge.
 - #39, SMB backup, commit `e56552d`, with the `remotepasswd` / `remotepath` key fix in `6a10ea2`.
 
+## Release
+
+Use semantic versioning from here on.
+
+The first release is this tree as it stands: the 2020 hotfixes and the minor fixes already on `dev`. That release comes before any major overhaul. The version number is not chosen yet, and the program still prints `Pre 1.1`. `main` stays 1.0 Release 3 until the review.
+
 ## Left for later
 
 1. Close [#63](https://github.com/randyoyarzabal/reoback/issues/63). The agent can open issues and cannot edit, close, or comment. GitHub answers those calls with `Resource not accessible by integration` and asks for the app permission `issues=write`.
@@ -45,3 +51,4 @@ These reports are already addressed on `dev`, and the issues are still open:
 4. Labels were not created. The same permission blocks them.
 5. No git tag and no GitHub release for 1.0 Release 3.
 6. The imported bugs, support requests, and `docs/TODO` items are tracked and not implemented, except the `dev` fixes named above. New work belongs on `dev`.
+7. After the review, cut the first semver release from `dev`: the hotfixes and minor fixes only. No major overhaul in that release. Set the version string in the program to that number.
