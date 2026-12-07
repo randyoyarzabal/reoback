@@ -26,17 +26,22 @@
 #    1:45 AM.  Change the time and path where necesary.
 #    45 1 * * * root /usr/reoback/run_reoback.sh
 #
-# 3. Make sure the path definitions below are correct.
+# 3. The paths below follow this script, so a checkout can be run with
+#    ./run_reoback.sh. Edit conf/settings.conf before a real backup.
+#    The settings file still uses absolute paths for data and archives.
 #
 # 4. That's it!
 
+# Directory that contains this script (checkout or install prefix).
+here=$(CDPATH= cd -- "$(dirname -- "$0")" && pwd)
+
 # Location of the configuration file.
-config="/home/sforge/reoback/settings.conf"
+config="$here/conf/settings.conf"
 
 # Change to reflect where REOBack is installed
-reoback="/home/sforge/reoback/reoback.pl" 
+reoback="$here/reoback.pl"
 
 # Do not modify this line.
-$reoback $config
+"$reoback" "$config"
 
 

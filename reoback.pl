@@ -158,7 +158,7 @@ if ( $config{"remotebackup"} ) {
         $config{"remotepath"}." ".$config{"localmount"};  			
      }elsif ( $config{"rbackuptype"} eq "SMB" ){
         $tmpCMD = $config{"smbcommand"}." username=".$config{"remoteuser"}.",password=".
-        $config{"remotepassword"}." ".$config{"remothpath"}." ".$config{"localmount"};
+        $config{"remotepasswd"}." ".$config{"remotepath"}." ".$config{"localmount"};
      }
      printToScreen("Mounting $config{'rbackuptype'} volume in progress...");
      logger($DEBUG, "Remote backup type: $config{'rbackuptype'}");
@@ -1027,11 +1027,20 @@ sub truncTar {
 sub resetBackups{
   $fstat = $config{"datadir"}."status.dat";
   $archFiles = $config{"datadir"}."archives.dat";
-  if (-f $fstat || -f $archFiles) {
+  my $removed = 0;
+  # Unlink each file only when it exists. One missing file must not
+  # abort the reset of the other.
+  if ( -f $fstat ) {
     unlink ($fstat) or logDie ("Unable to delete $fstat");
+    $removed = 1;
+  }
+  if ( -f $archFiles ) {
     unlink ($archFiles) or logDie ("Unable to delete $archFiles");
+    $removed = 1;
+  }
+  if ( $removed ) {
     printToScreen("Backups were sucessfully reset.\n");
-  } 
+  }
   else {
     printToScreen("Status files not found.  Backups already reset.\n");
   }
