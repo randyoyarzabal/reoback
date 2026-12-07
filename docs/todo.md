@@ -8,12 +8,12 @@ SourceForge is abandoned. REOBack is maintained at <https://github.com/randyoyar
 
 | Branch | What it is |
 | --- | --- |
-| `main` | REOBack 1.0 Release 3 (23 March 2002), the last published release. This is the default branch. `reoback.pl` on this branch is still that release, so `reoback.pl --help` there still prints the old SourceForge address. |
-| `dev` | Work after that release: SourceForge CVS through the unreleased Pre 1.1 tip (22 November 2007), the three 2020 hotfixes, and the later fixes in [`REVIVAL.md`](https://github.com/randyoyarzabal/reoback/blob/dev/docs/REVIVAL.md). The program still prints `Pre 1.1`. Version 1.1 was never published. |
+| `main` | REOBack 1.0 Release 3 (23 March 2002), the last published release. This is the default branch. The program is that release. The MacKP hotfixes are not on this branch. Nothing from `dev` is merged here until a full review and cleanup. |
+| `dev` | The hotfix line. SourceForge CVS through the unreleased Pre 1.1 tip (22 November 2007), then the three 2020 hotfixes from MacKP (`7400d86`, `04d8742`, `4b2734e`), then the later fixes in [`REVIVAL.md`](https://github.com/randyoyarzabal/reoback/blob/dev/docs/REVIVAL.md). The program still prints `Pre 1.1`. Version 1.1 was never published. |
 
 The 2017 placeholder branch `master` was deleted on December 6, 2026. It is not part of the CVS history.
 
-`README.md` and `LICENSE` are on both branches. GitHub reports the license as GPL-2.0. The project header that used to sit above the GPL text remains in `docs/LICENSE`. The man page is `docs/man/reoback.1` (the `.gz` files are the same page). On `dev`, the man page and `reoback.pl --help` name GitHub as the project home and include `--full` and `--reset`.
+`README.md`, `LICENSE`, and this note were copied onto `main` before the review. GitHub reports the license as GPL-2.0. The project header that used to sit above the GPL text remains in `docs/LICENSE`. Further edits stay on `dev` until that review. The man page is `docs/man/reoback.1` (the `.gz` files are the same page). On `dev`, the man page and `reoback.pl --help` name GitHub as the project home and include `--full` and `--reset`.
 
 ## Tracker
 
