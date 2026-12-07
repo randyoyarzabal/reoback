@@ -16,7 +16,7 @@ The 2017 placeholder branch `master` has been deleted.
 
 REOBack is free software under the GNU General Public License, version 2, or (at your option) any later version. The license text is [`LICENSE`](LICENSE) and [`docs/LICENSE`](docs/LICENSE).
 
-Copyright (c) 2001, 2002 Randy Oyarzabal. The other developers, the 2020 hotfix authors, and the patches from the SourceForge years are in [docs/CREDITS.md](docs/CREDITS.md).
+Copyright (c) 2001, 2002 Randy Oyarzabal. The other developers, the 2020 hotfix authors, and the SourceForge patches, including the ones with no reply, are in [docs/CREDITS.md](docs/CREDITS.md).
 
 ## What a checkout contains
 
