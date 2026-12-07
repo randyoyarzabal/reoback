@@ -1,0 +1,145 @@
+.TH REOBACK.PL "1" "September 2001" "REOBack 1.0"
+
+.SH NAME
+reoback.pl \- A simple backup solution.
+
+.SH SYNOPSIS
+.B reoback.pl
+[\fIOPTION\fR] [\fICONFIG-FILE\fR]
+
+.SH DESCRIPTION
+.PP
+Pronounced as "Ray-o-back", REOBack is a simple backup solution designed 
+for Linux Users AND System Administrators. It is designed to be simple to 
+set-up and and easy to use. Great as a quick solution for those who 
+procrastinate about backups.
+
+.PP
+Backups are performed by reading the user supplied configuration files and
+creating tar/gzip archives of the files defined.  REOBack is developed to
+support nightly backups runs and as such, its first run is always a full
+backup.  That is, archive every file regardless of its modification stamp.
+
+.PP
+REOBack keeps track of what type of backup to perform by storing backup
+information in the "datadir" directory defined in the configuration file.
+Therefore, deleting all files in the "datadir" directory will cause
+REOBack to perform a full backup on its next run.
+
+.PP
+REOBack can keep backups for any number of days.  The variable
+"backupdays" in  the configuration defines this number.  For example: a
+setting of "7", will cause REOBack to keep seven days of backup.  It will
+then delete old backups after reaching the next "7" days.  Here's an
+example:
+
+.PP
+Assume we want to keep 7 days worth of backup, that is keep a history of 
+any file for 7 days.
+
+.PP
+backupdays = 7 (set in the configuration file)
+
+.NF
+.BR 
+DAY  BACKUPTYPE        |     DAY    BACKUPTYPE  
+
+.BR 
+\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\-\- 
+
+.BR 
+1    FULL              |      8     FULL
+
+.BR 
+2    INC               |      9     INC
+
+.BR
+3    INC               |      10    INC
+
+.BR
+4    INC               |      11    INC
+
+.BR
+5    INC               |      12    INC
+
+.BR
+6    INC               |      13    INC
+
+.BR
+7    INC (Delete 8-14) |      14    INC (Delete (1-7)
+
+.PP
+Notice that it keeps 14 days (backupdays x 2) worth of backup before it
+deletes the old backups.  That is because we don't want to delete the old
+backups until the next full backups are finished.
+
+.PP
+When running a FULL backup, REOBack will archive ALL files and directories
+defined.  INCREMENTAL backups on the other hand only archives files that
+changes since the last full backup.  This means that if you added or
+modified files in a directory defined for backups, after the last full
+backup time, they will be picked up in every run until the next full
+backup time passes.
+
+.SH OPTIONS
+.TP
+\fB\-f\fR, \fB\-\-full\fR
+force a full backup. The configuration file is required.
+.TP
+\fB\-h\fR, \fB\-\-help\fR, \fB\-\-usage\fR
+display help information.
+.TP
+\fB\-r\fR, \fB\-\-reset\fR
+delete status.dat and archives.dat so the next run starts at day 1.
+The configuration file is required. A missing status file is skipped.
+.TP
+\fB\-v\fR, \fB\-\-version\fR
+display version information. This tree prints Pre 1.1.
+.TP
+\fBCONFIG\-FILE\fR
+this file is distributed as conf/settings.conf but can be named whatever you 
+want.
+
+.SH NOTES
+If you want to run 
+.B reoback.pl 
+on a cron job, a file named
+.B run_reoback.sh
+is provided (see sources) for convenience.  It includes basic instructions 
+on how to set-up your crontab.
+
+.SH COPYRIGHT
+reoback.pl is Copyright (c) 2001 Randy Oyarzabal.
+
+.PP
+This program is free software; you can redistribute it and/or modify it 
+under the terms of the GNU General Public License as published by the Free 
+Software Foundation; either version 2 of the License, or (at your option) 
+any later version.
+
+.PP
+This program is distributed in the hope that it will be useful, but 
+WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY 
+or FITNESS FOR A PARTICULAR PURPOSE.  See the GNU Library General Public 
+License for more details.
+
+.PP
+You should have received a copy of the GNU General Public License along 
+with this program; if not, write to the Free Software Foundation, Inc., 59 
+Temple Place - Suite 330, Boston, MA 02111-1307, USA.
+
+.SH BUGS
+The SourceForge project is abandoned.
+Report bugs at:
+https://github.com/randyoyarzabal/reoback/issues
+
+.SH AUTHORS
+Randy Oyarzabal <techno91@users.sourceforge.net>
+
+.SH CONTRIBUTORS
+Andy Swanner, Richard Griswold, Nate Steffenhagen, and Anthony L. Awtrey (SCP).
+.PP
+Remote backup on this tree can use NFS, FTP, SMB, or SCP.
+SCP does not delete old archives. See docs/SCP-INFO.
+
+.BR

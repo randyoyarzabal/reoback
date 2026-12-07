@@ -1,4 +1,12 @@
 ############################################################################
+# The SourceForge project is abandoned and is not maintained.
+# REOBack is maintained on GitHub:
+# https://github.com/randyoyarzabal/reoback
+# Report bugs and requests at:
+# https://github.com/randyoyarzabal/reoback/issues
+############################################################################
+
+############################################################################
 # REOBack - CHANGES
 # $Id$
 ############################################################################
@@ -45,6 +53,19 @@ in 2020:
 
 - logDie and logWarn call die and warn when Log::Log4perl is off.
   They had been calling themselves.
+
+
+December 6, 2026: GitHub is the maintained home
+=================================
+
+- The SourceForge project is abandoned. Issues and the manual now
+  point at https://github.com/randyoyarzabal/reoback
+
+- README.md is the manual for this branch. LICENSE at the repository
+  root is the GPL-2 text from docs/LICENSE.
+
+- docs/man/reoback.1 is the man page in plain text, including --full
+  and --reset. The .gz file is the same page.
 
 
 November 23, 2007: Version 1.1 Release 1

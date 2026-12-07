@@ -1,4 +1,12 @@
 ############################################################################
+# The SourceForge project is abandoned and is not maintained.
+# REOBack is maintained on GitHub:
+# https://github.com/randyoyarzabal/reoback
+# Report bugs and requests at:
+# https://github.com/randyoyarzabal/reoback/issues
+############################################################################
+
+############################################################################
 # REOBack - MANUALS
 # $Id$
 ############################################################################
@@ -25,3 +33,9 @@ formats (PDF, HTML etc.)
 
 English:	none yet.
 Spanish:	http://www.flcnet.es/tbe/luismi/Documentos/reoback.htm
+The English pages in this tree are README.md, docs/README, and
+docs/INSTALL. The man page is docs/man/reoback.1 (reoback.pl.1 is
+the same page). The .gz files are that page, compressed.
+
+The Spanish manual below was written for the SourceForge project.
+That site is abandoned.

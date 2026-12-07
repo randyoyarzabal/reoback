@@ -1142,7 +1142,8 @@ Options:
 -r, --reset             Reset backups to start at 1. (<configfile> required)
 -v, --version           Display version information.
 
-See http://sourceforge.net/projects/reoback/ for project info.
+Project home: https://github.com/randyoyarzabal/reoback
+The SourceForge project is abandoned.
 
 This program is distributed in the hope that it will be useful, but
 WITHOUT ANY WARRANTY; without even the implied warranty of MERCHANTABILITY
